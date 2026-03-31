@@ -1,16 +1,15 @@
-## Hi there 👋
+Personal Information
 
-<!--
-**Monster-3-2/Monster-3-2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Name:Sankil Sudrik
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Registration Number: 25BAI10311
+
+
+Branch:  B.Tech CSE-AIML
+
+
+Year: 1st
+
+
+Module: CSE0001 - Digital Literacy 
